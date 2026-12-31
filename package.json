@@ -1,0 +1,25 @@
+{
+  "name": "did-the-agent-see-it",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tell apart a message that was sent to a Claude Code session and one that the model really saw.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node demo/demo.ts",
+    "check": "node src/cli.ts",
+    "record": "node record/record.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
