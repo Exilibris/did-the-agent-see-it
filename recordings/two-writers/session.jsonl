@@ -1,0 +1,37 @@
+{"type":"api-request-route"}
+{"type":"queue-operation","operation":"enqueue","content":"list the open bugs\n[message-id: 4ec4f659-da6e-403b-87ed-a45dfa7f33f4]"}
+{"type":"queue-operation"}
+{"type":"user","uuid":"a6ac7bea-2b19-4cd6-965e-dc2f33e55690","parentUuid":null,"version":"2.1.358","message":{"content":"list the open bugs\n[message-id: 4ec4f659-da6e-403b-87ed-a45dfa7f33f4]"}}
+{"type":"attachment","uuid":"61d8c9c3-2e0d-4bd2-b11c-322bf5ddff1e","parentUuid":"a6ac7bea-2b19-4cd6-965e-dc2f33e55690","version":"2.1.358"}
+{"type":"attachment","uuid":"fdb1665d-bb9a-44dd-9ab2-ad9f8b46291c","parentUuid":"61d8c9c3-2e0d-4bd2-b11c-322bf5ddff1e","version":"2.1.358"}
+{"type":"atis-latch"}
+{"type":"attachment","uuid":"911ed693-cb6d-4ff1-b02a-ca2a39b9bbf0","parentUuid":"fdb1665d-bb9a-44dd-9ab2-ad9f8b46291c","version":"2.1.358"}
+{"type":"attachment","uuid":"d3296b16-0be7-482c-adba-602c98dd19b6","parentUuid":"911ed693-cb6d-4ff1-b02a-ca2a39b9bbf0","version":"2.1.358"}
+{"type":"attachment","uuid":"40dba054-71df-48bb-9760-af97231622a2","parentUuid":"d3296b16-0be7-482c-adba-602c98dd19b6","version":"2.1.358"}
+{"type":"attachment","uuid":"d0534853-4ced-4553-8d53-516f0f9f37eb","parentUuid":"40dba054-71df-48bb-9760-af97231622a2","version":"2.1.358"}
+{"type":"api-request-shape"}
+{"type":"api-request-blob"}
+{"type":"api-request-blob"}
+{"type":"api-request"}
+{"type":"assistant","uuid":"42e0175e-88f9-4d9c-89c8-a05aa07618c5","parentUuid":"d0534853-4ced-4553-8d53-516f0f9f37eb","version":"2.1.358","message":{"model":"claude-opus-5-6"}}
+{"type":"attachment","uuid":"88ee7b63-484c-4422-8165-70944e821920","parentUuid":"42e0175e-88f9-4d9c-89c8-a05aa07618c5","version":"2.1.358"}
+{"type":"last-prompt"}
+{"type":"atis-latch"}
+{"type":"api-request-route"}
+{"type":"cost-state"}
+{"type":"queue-operation","operation":"enqueue","content":"close the oldest bug\n[message-id: f1584334-fb21-49fd-9794-b3fda4ffd481]"}
+{"type":"queue-operation"}
+{"type":"api-request-route"}
+{"type":"user","uuid":"3a381982-ffab-4b4e-b061-106dc2b75097","parentUuid":"88ee7b63-484c-4422-8165-70944e821920","version":"2.1.358","message":{"content":"close the oldest bug\n[message-id: f1584334-fb21-49fd-9794-b3fda4ffd481]"}}
+{"type":"api-request"}
+{"type":"queue-operation","operation":"enqueue","content":"label the newest bug\n[message-id: d078b4af-4aac-4e6f-8069-766eaa771375]"}
+{"type":"queue-operation"}
+{"type":"api-request-route"}
+{"type":"user","uuid":"9512bcb7-cf75-4d69-9278-2c9631df2876","parentUuid":"88ee7b63-484c-4422-8165-70944e821920","version":"2.1.358","message":{"content":"label the newest bug\n[message-id: d078b4af-4aac-4e6f-8069-766eaa771375]"}}
+{"type":"api-request-blob"}
+{"type":"api-request"}
+{"type":"assistant","uuid":"d1b1bc29-7293-4645-a70a-93a2ff0b1bb5","parentUuid":"9512bcb7-cf75-4d69-9278-2c9631df2876","version":"2.1.358","message":{"model":"claude-opus-5-6"}}
+{"type":"last-prompt"}
+{"type":"mode"}
+{"type":"api-request-route"}
+{"type":"cost-state"}

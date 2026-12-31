@@ -1,0 +1,41 @@
+{"type":"api-request-route"}
+{"type":"queue-operation","operation":"enqueue","content":"fix the login page\n[message-id: f599d686-5f90-4678-acf6-1b25e326b541]"}
+{"type":"queue-operation"}
+{"type":"user","uuid":"1aa61e5f-4dc2-47a6-bc78-1468bbc65e55","parentUuid":null,"version":"2.1.358","message":{"content":"fix the login page\n[message-id: f599d686-5f90-4678-acf6-1b25e326b541]"}}
+{"type":"attachment","uuid":"08b66ed3-e871-4ddf-a08a-407dfbf48b97","parentUuid":"1aa61e5f-4dc2-47a6-bc78-1468bbc65e55","version":"2.1.358"}
+{"type":"attachment","uuid":"d5100ef6-3aa8-4f51-bdd4-e161bbcf7612","parentUuid":"08b66ed3-e871-4ddf-a08a-407dfbf48b97","version":"2.1.358"}
+{"type":"atis-latch"}
+{"type":"attachment","uuid":"194d7ed8-b2a1-4d86-8a59-e10929d8f7bb","parentUuid":"d5100ef6-3aa8-4f51-bdd4-e161bbcf7612","version":"2.1.358"}
+{"type":"attachment","uuid":"e1e75300-0248-4b85-ba12-318bc3064418","parentUuid":"194d7ed8-b2a1-4d86-8a59-e10929d8f7bb","version":"2.1.358"}
+{"type":"attachment","uuid":"c7dab704-596d-4764-9859-e1fdbd0ee1be","parentUuid":"e1e75300-0248-4b85-ba12-318bc3064418","version":"2.1.358"}
+{"type":"attachment","uuid":"cc398c7b-2a3b-4390-8daf-34d8f27516a8","parentUuid":"c7dab704-596d-4764-9859-e1fdbd0ee1be","version":"2.1.358"}
+{"type":"api-request-shape"}
+{"type":"api-request-blob"}
+{"type":"api-request-blob"}
+{"type":"api-request"}
+{"type":"tools-used"}
+{"type":"assistant","uuid":"1104b26f-aefb-4de7-b130-ff7a95bdddb2","parentUuid":"cc398c7b-2a3b-4390-8daf-34d8f27516a8","version":"2.1.358","message":{"model":"claude-opus-5-6"}}
+{"type":"queue-operation","operation":"enqueue","content":"add a test\n[message-id: 91360dfc-2906-4527-8085-d128c9ada1b2]"}
+{"type":"user","uuid":"6354ced3-f026-4102-86c7-4fd8c1309303","parentUuid":"1104b26f-aefb-4de7-b130-ff7a95bdddb2","version":"2.1.358","message":{"content":[{"type":"tool_result"}]}}
+{"type":"attachment","uuid":"3e8b28bb-0b52-43ea-b86d-a800356d66ee","parentUuid":"6354ced3-f026-4102-86c7-4fd8c1309303","version":"2.1.358"}
+{"type":"queue-operation"}
+{"type":"attachment","uuid":"aeae8b89-14fc-4574-ae17-07a00863d8ba","parentUuid":"3e8b28bb-0b52-43ea-b86d-a800356d66ee","version":"2.1.358","attachment":{"type":"queued_command","prompt":"add a test\n[message-id: 91360dfc-2906-4527-8085-d128c9ada1b2]"}}
+{"type":"api-request-blob"}
+{"type":"api-request"}
+{"type":"assistant","uuid":"cd758376-2e89-4eff-a47a-907867c0e8ed","parentUuid":"aeae8b89-14fc-4574-ae17-07a00863d8ba","version":"2.1.358","message":{"model":"claude-opus-5-6"}}
+{"type":"queue-operation","operation":"enqueue","content":"update the changelog\n[message-id: c80eaaf5-7a8a-4ed7-8e89-0b9d4980f094]"}
+{"type":"last-prompt"}
+{"type":"atis-latch"}
+{"type":"api-request-route"}
+{"type":"queue-operation","operation":"enqueue","content":"bump the version\n[message-id: 254577ff-7785-4916-ae6d-18c114d109f5]"}
+{"type":"queue-operation"}
+{"type":"api-request-route"}
+{"type":"user","uuid":"1e416343-0454-4793-8652-cf2bd58b37c6","parentUuid":"cd758376-2e89-4eff-a47a-907867c0e8ed","version":"2.1.358","message":{"content":[{"type":"tool_result"}]}}
+{"type":"assistant","uuid":"a0d1f564-3174-43ad-947a-812c029c0a0d","parentUuid":"1e416343-0454-4793-8652-cf2bd58b37c6","version":"2.1.358","message":{"model":"<synthetic>"}}
+{"type":"user","uuid":"7257a69a-ab45-4ed9-a6e8-64bd36cc502b","parentUuid":"a0d1f564-3174-43ad-947a-812c029c0a0d","version":"2.1.358","message":{"content":"bump the version\n[message-id: 254577ff-7785-4916-ae6d-18c114d109f5]"}}
+{"type":"api-request"}
+{"type":"assistant","uuid":"46abc00d-5af4-4391-9f10-fbdc9d502c36","parentUuid":"7257a69a-ab45-4ed9-a6e8-64bd36cc502b","version":"2.1.358","message":{"model":"claude-opus-5-6"}}
+{"type":"queue-operation","operation":"enqueue","content":"write the release note\n[message-id: 8ca13b04-5999-49c0-bd94-86f49c6247dc]"}
+{"type":"queue-operation"}
+{"type":"user","uuid":"5cc318c3-d520-4a49-8253-edf273d40d48","parentUuid":"46abc00d-5af4-4391-9f10-fbdc9d502c36","version":"2.1.358","message":{"content":"write the release note\n[message-id: 8ca13b04-5999-49c0-bd94-86f49c6247dc]"}}
+{"type":"api-request"}
